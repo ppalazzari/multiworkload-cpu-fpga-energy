@@ -84,7 +84,7 @@ def figure(R, G, path):
         a.plot([lo, hi], [lo, hi], "k--", lw=0.6); a.set_xlim(lo, hi); a.set_ylim(lo, hi)
         a.set_xlabel("predicted energy (kJ)"); a.set_ylabel("measured energy (kJ)")
         a.legend(loc="lower right", fontsize=7, frameon=False)
-    fig.tight_layout(); fig.savefig(path)
+    fig.tight_layout(); fig.savefig(path, metadata={"CreationDate": None})
 
 
 def main():

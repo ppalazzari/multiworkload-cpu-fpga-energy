@@ -82,7 +82,7 @@ def figure(A, B, path):
         a.set_yticks(y); a.set_yticklabels([d[0] for d in D], fontsize=7)
         a.set_xlim(0, max(d[1] for d in D) * 1.55); a.set_xlabel("energy, $N_w=30$ (kJ)"); a.set_title(t, fontsize=8.5)
         a.tick_params(axis="y", length=0); a.grid(axis="x", color="#e5e5e5", lw=0.6); a.set_axisbelow(True)
-    fig.tight_layout(w_pad=2.5); fig.savefig(path)
+    fig.tight_layout(w_pad=2.5); fig.savefig(path, metadata={"CreationDate": None})
 
 
 def main():
