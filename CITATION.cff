@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper below."
 title: "Energy-optimal allocation of multiple workloads on CPU-FPGA nodes: code and data"
 type: software
+version: "1.1.0"
+date-released: "2026-12-11"
 authors:
   - family-names: Palazzari
     given-names: Paolo

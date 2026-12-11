@@ -1,0 +1,57 @@
+[FPGA:IM] INFO: Reading ~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin
+[FPGA:IM] Loading: '~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin'
+[FPGA:IM] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:IM] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:IM] Device[0]: program successful!
+[FPGA:IM] Read Lamborghini_4096x4096_24bpp
+[CPU:NB] n_bodies=1036800  thread=48  unita'=4  EPS=1e-07
+[CPU:NB] unita': 4  tempo: 327.153 s  per unita': 81.7881 s  throughput: 12.241 GPair/s
+[FPGA:IM] computation ended. Writing output file
+[FPGA:IM] done
+[FPGA:IM] Processed 27963 (4096x4096) images 
+[FPGA:IM] Image Size = 16777216 pixels
+[FPGA:IM] Overall processing elapsed time : 552264721.000000 us
+[FPGA:IM] Write BW : 2430.399678 MB/sec
+[FPGA:IM] Nb clock cycles to process the images : 107691620595.000000
+[FPGA:IM] Nb pixels/cycle processed : 13.069019
+[FPGA:IM] Number of operations performed: 675258511115352.000000
+[FPGA:IM] Number of operations/cycle performed: 6270.297609
+[FPGA:IM] sustained speed : 1138.735594 GOp/s
+[FPGA:IM] PROCESSING IMAGE FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  NB      4   44.54   58.55    3608    15533    520.1  0.5680
+  IM      9   60.08   21.50     607     7645    273.9  0.2635
+  priorita' energia: NB > IM
+  priorita' tempo  : NB > IM
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                   427.7      435.5
+ripartizione                546.1      456.4   <- T_A=546.1 T_B=234.2 c=1
+tutto FPGA                  729.7      539.4
+
+risparmio previsto: -4.8% vs CPU, 15.4% vs FPGA
+
+sequenza FPGA: IM(9)
+sequenza CPU : NB(4)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  14:51:48
+<<< END    15:01:08
+
+==================================================================
+  FPGA
+     IM    calcolo    552.3 s   transizione    6.3 s
+     tot   calcolo    552.3 s   transizioni    6.3 s   (1.13% del makespan)
+  CPU
+     NB    calcolo    327.2 s   transizione   61.0 s
+     tot   calcolo    327.2 s   transizioni   61.0 s   (10.91% del makespan)
+
+  MAKESPAN 559.2 s   (previsto 546.1 s, scarto +2.4%)
+
+  Finestra: 1795960308.907 -> 1795960868.139 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga2_1129_1248/runs.tsv

@@ -1,0 +1,65 @@
+[FPGA:DE] Found Platform
+[FPGA:DE] Platform Name: Xilinx
+[FPGA:DE] INFO: Reading ~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:DE] Loading: '~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:DE] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:DE] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:DE] Device[0]: program successful!
+[FPGA:DE] MAX_MEM_ALLOC_SIZE = 4 GB
+[FPGA:DE] GLOBAL_MEM_SIZE    = 0 GB
+[FPGA:DE] XRT build version: 2.19.194
+[FPGA:DE] Build hash: 7d8151e6ee73c6ec2e99501a58c9c2eca6cc68ce
+[FPGA:DE] Build date: 2025-05-18 11:45:44
+[FPGA:DE] Git branch: 2025.1
+[FPGA:DE] PID: 1219340
+[FPGA:DE] UID: 28063
+[FPGA:DE] [Sun Nov 29 13:39:57 2026 GMT]
+[FPGA:DE] HOST: cresco8-fpga1.portici.enea.it
+[FPGA:DE] EXE: ~/energy_comparisons/work/hosts_dev/deflate_host_dev
+[FPGA:DE] [XRT] WARNING: unaligned host pointer '0x7ffe5a327330' detected, this leads to extra memcpy
+[CPU:NB] n_bodies=1036800  thread=48  unita'=4  EPS=1e-07
+[CPU:NB] unita': 4  tempo: 272.967 s  per unita': 68.2417 s  throughput: 14.670 GPair/s
+[FPGA:DE] Input File Size = 1072668082176 [B]
+[FPGA:DE] Output File Size = 884557424 [B]
+[FPGA:DE] Deflating elapsed time : 541313833.000000 usec
+[FPGA:DE] Throughput = 1889.802066 [MB/sec]
+[FPGA:DE] 
+[FPGA:DE] Logger stopped
+[FPGA:DE] CONVERTER TEST PASSED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  NB      4   44.54   58.55    3608    15533    520.1  0.5680
+  DE      9   59.14   37.67     834     8269    353.8  0.3891
+  priorita' energia: NB > DE
+  priorita' tempo  : NB > DE
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                   573.2      544.7
+ripartizione                537.7      452.5   <- T_A=537.7 T_B=234.2 c=1
+tutto FPGA                  721.2      535.4
+
+risparmio previsto: 16.9% vs CPU, 15.5% vs FPGA
+
+sequenza FPGA: DE(9)
+sequenza CPU : NB(4)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  14:39:51
+<<< END    14:48:58
+
+==================================================================
+  FPGA
+     DE    calcolo    541.3 s   transizione    6.4 s
+     tot   calcolo    541.3 s   transizioni    6.4 s   (1.17% del makespan)
+  CPU
+     NB    calcolo    273.0 s   transizione   63.6 s
+     tot   calcolo    273.0 s   transizioni   63.6 s   (11.62% del makespan)
+
+  MAKESPAN 547.8 s   (previsto 537.7 s, scarto +1.9%)
+
+  Finestra: 1795959591.018 -> 1795960138.860 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga1_1129_1248/runs.tsv

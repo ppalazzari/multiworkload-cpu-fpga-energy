@@ -1,0 +1,30 @@
+Idle power (mean of V2): 634.0 W; predicted optimum (20,30,0,0) 2115.5 kJ
+
+StarPU policies, simulated (units queued workload by workload, QP, NB, DE, IM)
+  eager/lws                              (16,17,12,7) reconfigurations 4  T 2661 s  E 2477.0 kJ (+17.1% vs predicted optimum)
+  dm (earliest finish)                   (17,16,12,7) reconfigurations 4  T 2662 s  E 2479.6 kJ (+17.2% vs predicted optimum)
+  dmda, default (alpha 1, gamma 1000)    (17,16,12,7) reconfigurations 4  T 2662 s  E 2479.6 kJ (+17.2% vs predicted optimum)
+  dmda with energy and idle power        (17,16,12,7) reconfigurations 4  T 2662 s  E 2479.6 kJ (+17.2% vs predicted optimum)
+
+Energy ratio E_C/E_F: QP 49.6, DE 15.8, IM 13.2, NB 5.7 -> (30,0,21,0)
+
+Table 10. Scheduling strategies, interrupt configuration, N_w = 30, one card
+  energy = makespan optimum            (20, 30, 0, 0)   pred.  2115.5  meas.  2088.9 (4)    +0.0%
+  juxtaposed single-workload optima    (17, 17, 12, 7)  pred.  2475.8  meas.  2461.4 (4)   +17.8%
+  energy ratio E_C/E_F                 (30, 0, 21, 0)   pred.  2498.4  meas.  2502.8 (2)   +19.8%
+  all-FPGA                             (30, 30, 30, 30) pred.  4116.5  meas.  4154.3 (2)   +98.9%
+  all-CPU                              (0, 0, 0, 0)     pred.  4576.9  meas.  4577.0 (2)  +119.1%
+  online, eager/lws                    (16, 17, 12, 7)  pred.  2477.0  +17.1% predicted
+  online, dmda with energy and idle power (17, 16, 12, 7)  pred.  2479.6  +17.2% predicted
+
+Fig. 2
+  (a) energy optimum (= makespan optimum)     2088.9 kJ 
+  (a) online eager/lws                        2477.0 kJ +17% (predicted)
+  (a) juxtaposed optima                       2461.4 kJ +18%
+  (a) energy ratio $E_C/E_F$                  2502.8 kJ +20%
+  (a) all on the FPGA                         4154.3 kJ +99%
+  (a) all on the CPUs                         4577.0 kJ +119%
+  (b) optimum with interference               2260.1 kJ 
+  (b) optimum w/o interference                2506.3 kJ +11%
+  (b) juxtaposed optima                       2674.1 kJ +18%
+  (b) energy ratio $E_C/E_F$                  2851.8 kJ +26%

@@ -1,0 +1,56 @@
+[FPGA:QP] Blocco       : 256 MB (16777216 parole da 128 bit)
+[FPGA:QP] Iterazioni   : 1330
+[FPGA:QP] Dati totali  : 332.5 GB
+[FPGA:QP] INFO: Reading ~/workspace/QP_DYN/migr_quad_u55c/build/binary_container_1.xclbin
+[FPGA:QP] INFO: device[0] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:33:00.1
+[FPGA:QP] INFO: device[1] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:cc:00.1
+[FPGA:QP] INFO: QP_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:QP] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:QP] Device[0]: program successful!
+[FPGA:QP] DEVICE_USED index=0 bdf=0000:33:00.1
+[FPGA:QP] INFO: QP_CUS=1 unita' di calcolo
+[FPGA:QP] Dati generati in RAM (seme fisso)
+[FPGA:QP] CHECK fpga cu=0 iters=1330 words=16777216 H=652bcb2cee98752f
+[FPGA:QP] 
+[FPGA:QP] --- risultati ---
+[FPGA:QP] H2C (fuori misura) : 24649 us;  BW = 10385.8 MB/s
+[FPGA:QP] C2H (fuori misura) : 20958 us;  BW = 12214.9 MB/s
+[FPGA:QP] Tempo di cifratura : 9.03329e+07 us (90.3329 s)
+[FPGA:QP] Per iterazione     : 67919.5 us
+[FPGA:QP] Throughput         : 3769.17 MB/s
+[FPGA:QP] TEST FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  QP      2   45.19   59.55     325    14072    536.1  0.5686
+  priorita' energia: QP
+  priorita' tempo  : QP
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                   119.1      112.9
+ripartizione                 95.8       68.8   <- T_A=95.8 T_B=0.0 c=1
+tutto FPGA                   95.8       68.8
+
+risparmio previsto: 39.0% vs CPU, 0.0% vs FPGA
+
+sequenza FPGA: QP(2)
+sequenza CPU : (vuota)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  10:40:31
+<<< END    10:42:07
+
+==================================================================
+  FPGA
+     QP    calcolo     90.3 s   transizione    6.1 s
+     tot   calcolo     90.3 s   transizioni    6.1 s   (6.34% del makespan)
+  CPU
+     tot   calcolo      0.0 s   transizioni    0.0 s   (0.00% del makespan)
+
+  MAKESPAN 96.7 s   (previsto 95.8 s, scarto +1.0%)
+
+  Finestra: 1795858831.003 -> 1795858927.728 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcal_cresco8-fpga2_1128_1011/runs.tsv
