@@ -1,0 +1,93 @@
+[CPU:QP] worker: 8 istanze x 4 thread = 32 core
+[CPU:QP]   unita' per istanza: [84, 83, 83, 83, 83, 83, 83, 83]
+[CPU:QP]   core di partenza  : [0, 4, 8, 12, 24, 28, 32, 36]
+[CPU:QP]   thread principali : [16, 17, 18, 19, 40, 41, 42, 43]
+[CPU:QP]   esempio: taskset -c 16 ~/qp-dyn/cpu/build/qp_dyn_quad_omp ~/energy_comparisons/work/data/qpdyn 84
+[CPU:QP] [inst0] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst0] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst0] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst0] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst1] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst1] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst1] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst1] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst2] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst2] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst2] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst2] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst3] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst3] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst3] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst3] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst4] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst4] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst4] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst4] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst5] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst5] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst5] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst5] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst6] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst6] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst6] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst6] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst7] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst7] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst7] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst7] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[FPGA:NB] n_bodies :1036800 T:17 threads: 1 dt: 0.001000
+[FPGA:NB] INFO: Reading ~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:NB] Loading: '~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:NB] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:NB] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[CPU:QP] tutte le istanze pronte
+[FPGA:NB] Device[0]: program successful!
+[CPU:QP] [inst1] unita': 83  tempo: 555.102 s  throughput: 0.037 GB/s
+[CPU:QP] [inst5] unita': 83  tempo: 524.417 s  throughput: 0.040 GB/s
+[CPU:QP] [inst4] unita': 83  tempo: 541.770 s  throughput: 0.038 GB/s
+[CPU:QP] [inst6] unita': 83  tempo: 538.601 s  throughput: 0.039 GB/s
+[CPU:QP] [inst3] unita': 83  tempo: 547.819 s  throughput: 0.038 GB/s
+[CPU:QP] [inst2] unita': 83  tempo: 531.945 s  throughput: 0.039 GB/s
+[CPU:QP] [inst0] unita': 84  tempo: 551.500 s  throughput: 0.038 GB/s
+[CPU:QP] [inst7] unita': 83  tempo: 551.078 s  throughput: 0.038 GB/s
+[CPU:QP] worker: chiusura delle 8 istanze in 0.11 s
+[CPU:QP] worker: 555.10 s per 665 unita'
+[FPGA:NB] Simulated 1036800 particles
+[FPGA:NB] computing time: 757.155817
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  QP      1   45.19   59.55     325    14072    536.1  0.5686
+  NB     17   44.54   58.55    3608    15533    520.1  0.5680
+  priorita' energia: QP > NB
+  priorita' tempo  : QP > NB
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                  1054.9     1029.2
+ripartizione                762.6      618.4   <- T_A=762.6 T_B=59.5 c=1
+tutto FPGA                  813.2      640.6
+
+risparmio previsto: 39.9% vs CPU, 3.5% vs FPGA
+
+sequenza FPGA: NB(17)
+sequenza CPU : QP(1)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  13:39:55
+<<< END    13:52:44
+
+==================================================================
+  FPGA
+     NB    calcolo    757.2 s   transizione   11.4 s
+     tot   calcolo    757.2 s   transizioni   11.4 s   (1.48% del makespan)
+  CPU
+     QP    calcolo    555.1 s   transizione    0.3 s
+     tot   calcolo    555.1 s   transizioni    0.3 s   (0.04% del makespan)
+
+  MAKESPAN 768.7 s   (previsto 762.6 s, scarto +0.8%)
+
+  Finestra: 1795955995.827 -> 1795956764.543 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga2_1129_1248/runs.tsv

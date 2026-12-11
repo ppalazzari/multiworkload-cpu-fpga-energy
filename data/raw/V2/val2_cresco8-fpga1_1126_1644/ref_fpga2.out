@@ -1,0 +1,195 @@
+[FPGA:QP] Blocco       : 256 MB (16777216 parole da 128 bit)
+[FPGA:QP] Blocco       : 256 MB (16777216 parole da 128 bit)
+[FPGA:QP] Iterazioni   : 9975
+[FPGA:QP] Dati totali  : 2493.75 GB
+[FPGA:QP] Iterazioni   : 9975
+[FPGA:QP] Dati totali  : 2493.75 GB
+[FPGA:QP] INFO: Reading ~/workspace/QP_DYN/migr_quad_u55c/build/binary_container_1.xclbin
+[FPGA:QP] INFO: Reading ~/workspace/QP_DYN/migr_quad_u55c/build/binary_container_1.xclbin
+[FPGA:QP] INFO: device[0] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:33:00.1
+[FPGA:QP] INFO: device[1] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:cc:00.1
+[FPGA:QP] INFO: QP_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:QP] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:QP] INFO: device[0] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:33:00.1
+[FPGA:QP] INFO: device[1] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:cc:00.1
+[FPGA:QP] INFO: QP_DEVICE=1 -> device[1], nessun ripiego
+[FPGA:QP] Trying to program device[1]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:QP] Device[0]: program successful!
+[FPGA:QP] DEVICE_USED index=0 bdf=0000:33:00.1
+[FPGA:QP] INFO: QP_CUS=1 unita' di calcolo
+[FPGA:QP] Device[1]: program successful!
+[FPGA:QP] DEVICE_USED index=1 bdf=0000:cc:00.1
+[FPGA:QP] INFO: QP_CUS=1 unita' di calcolo
+[FPGA:QP] Dati generati in RAM (seme fisso)
+[FPGA:QP] Dati generati in RAM (seme fisso)
+[FPGA:QP] CHECK fpga cu=0 iters=9975 words=16777216 H=52956fa8d190a586
+[FPGA:QP] 
+[FPGA:QP] --- risultati ---
+[FPGA:QP] H2C (fuori misura) : 26156 us;  BW = 9787.43 MB/s
+[FPGA:QP] C2H (fuori misura) : 21363 us;  BW = 11983.3 MB/s
+[FPGA:QP] Tempo di cifratura : 6.77472e+08 us (677.472 s)
+[FPGA:QP] Per iterazione     : 67917 us
+[FPGA:QP] Throughput         : 3769.3 MB/s
+[FPGA:QP] TEST FINISHED
+[FPGA:NB] n_bodies :1036800 T:15 threads: 1 dt: 0.001000
+[FPGA:NB] INFO: Reading ~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:QP] CHECK fpga cu=0 iters=9975 words=16777216 H=52956fa8d190a586
+[FPGA:QP] 
+[FPGA:QP] --- risultati ---
+[FPGA:QP] H2C (fuori misura) : 23929 us;  BW = 10698.3 MB/s
+[FPGA:QP] C2H (fuori misura) : 21040 us;  BW = 12167.3 MB/s
+[FPGA:QP] Tempo di cifratura : 6.7749e+08 us (677.49 s)
+[FPGA:QP] Per iterazione     : 67918.8 us
+[FPGA:QP] Throughput         : 3769.21 MB/s
+[FPGA:QP] TEST FINISHED
+[FPGA:NB] Loading: '~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:NB] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:NB] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:NB] n_bodies :1036800 T:15 threads: 1 dt: 0.001000
+[FPGA:NB] INFO: Reading ~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:NB] Loading: '~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:NB] INFO: FPGA_DEVICE=1 -> device[1], nessun ripiego
+[FPGA:NB] Trying to program device[1]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:NB] Device[0]: program successful!
+[FPGA:NB] Device[1]: program successful!
+[FPGA:NB] Simulated 1036800 particles
+[FPGA:NB] computing time: 668.030837
+[FPGA:DE] Found Platform
+[FPGA:DE] Platform Name: Xilinx
+[FPGA:DE] INFO: Reading ~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:DE] Loading: '~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:DE] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:DE] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:NB] Simulated 1036800 particles
+[FPGA:NB] computing time: 667.939813
+[FPGA:DE] Found Platform
+[FPGA:DE] Platform Name: Xilinx
+[FPGA:DE] INFO: Reading ~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:DE] Loading: '~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:DE] INFO: FPGA_DEVICE=1 -> device[1], nessun ripiego
+[FPGA:DE] Trying to program device[1]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:DE] Device[0]: program successful!
+[FPGA:DE] MAX_MEM_ALLOC_SIZE = 4 GB
+[FPGA:DE] GLOBAL_MEM_SIZE    = 0 GB
+[FPGA:DE] XRT build version: 2.19.194
+[FPGA:DE] Build hash: 7d8151e6ee73c6ec2e99501a58c9c2eca6cc68ce
+[FPGA:DE] Build date: 2025-05-18 11:45:44
+[FPGA:DE] Git branch: 2025.1
+[FPGA:DE] PID: 2209822
+[FPGA:DE] UID: 28063
+[FPGA:DE] [Fri Nov 27 06:53:46 2026 GMT]
+[FPGA:DE] HOST: cresco8-fpga1.portici.enea.it
+[FPGA:DE] EXE: ~/energy_comparisons/work/hosts_dev/deflate_host_dev
+[FPGA:DE] [XRT] WARNING: unaligned host pointer '0x7ffe8729ccb0' detected, this leads to extra memcpy
+[FPGA:DE] Device[1]: program successful!
+[FPGA:DE] MAX_MEM_ALLOC_SIZE = 4 GB
+[FPGA:DE] GLOBAL_MEM_SIZE    = 0 GB
+[FPGA:DE] XRT build version: 2.19.194
+[FPGA:DE] Build hash: 7d8151e6ee73c6ec2e99501a58c9c2eca6cc68ce
+[FPGA:DE] Build date: 2025-05-18 11:45:44
+[FPGA:DE] Git branch: 2025.1
+[FPGA:DE] PID: 2209834
+[FPGA:DE] UID: 28063
+[FPGA:DE] [Fri Nov 27 06:53:47 2026 GMT]
+[FPGA:DE] HOST: cresco8-fpga1.portici.enea.it
+[FPGA:DE] EXE: ~/energy_comparisons/work/hosts_dev/deflate_host_dev
+[FPGA:DE] [XRT] WARNING: unaligned host pointer '0x7fff21ead540' detected, this leads to extra memcpy
+[FPGA:DE] Input File Size = 1787780136960 [B]
+[FPGA:DE] Output File Size = 42606608 [B]
+[FPGA:DE] Deflating elapsed time : 882063584.000000 usec
+[FPGA:DE] Throughput = 1932.921879 [MB/sec]
+[FPGA:DE] 
+[FPGA:DE] Logger stopped
+[FPGA:DE] CONVERTER TEST PASSED
+[FPGA:IM] INFO: Reading ~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin
+[FPGA:IM] Loading: '~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin'
+[FPGA:IM] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:IM] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:IM] Device[0]: program successful!
+[FPGA:IM] Read Lamborghini_4096x4096_24bpp
+[FPGA:DE] Input File Size = 1787780136960 [B]
+[FPGA:DE] Output File Size = 42606608 [B]
+[FPGA:DE] Deflating elapsed time : 891657631.000000 usec
+[FPGA:DE] Throughput = 1912.124049 [MB/sec]
+[FPGA:DE] 
+[FPGA:DE] Logger stopped
+[FPGA:DE] CONVERTER TEST PASSED
+[FPGA:IM] INFO: Reading ~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin
+[FPGA:IM] Loading: '~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin'
+[FPGA:IM] INFO: FPGA_DEVICE=1 -> device[1], nessun ripiego
+[FPGA:IM] Trying to program device[1]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:IM] Device[1]: program successful!
+[FPGA:IM] Read Lamborghini_4096x4096_24bpp
+[FPGA:IM] computation ended. Writing output file
+[FPGA:IM] done
+[FPGA:IM] Processed 46605 (4096x4096) images 
+[FPGA:IM] Image Size = 16777216 pixels
+[FPGA:IM] Overall processing elapsed time : 899739367.000000 us
+[FPGA:IM] Write BW : 2486.320019 MB/sec
+[FPGA:IM] Nb clock cycles to process the images : 175449176565.000000
+[FPGA:IM] Nb pixels/cycle processed : 13.369721
+[FPGA:IM] Number of operations performed: 1125430616977896.000000
+[FPGA:IM] Number of operations/cycle performed: 6414.567677
+[FPGA:IM] sustained speed : 1164.936178 GOp/s
+[FPGA:IM] PROCESSING IMAGE FINISHED
+[FPGA:IM] computation ended. Writing output file
+[FPGA:IM] done
+[FPGA:IM] Processed 46605 (4096x4096) images 
+[FPGA:IM] Image Size = 16777216 pixels
+[FPGA:IM] Overall processing elapsed time : 917158008.000000 us
+[FPGA:IM] Write BW : 2439.099894 MB/sec
+[FPGA:IM] Nb clock cycles to process the images : 178845811560.000000
+[FPGA:IM] Nb pixels/cycle processed : 13.115803
+[FPGA:IM] Number of operations performed: 1125430616977896.000000
+[FPGA:IM] Number of operations/cycle performed: 6292.742375
+[FPGA:IM] sustained speed : 1142.811741 GOp/s
+[FPGA:IM] PROCESSING IMAGE FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  QP     30   45.19   59.55     325    14072    536.1  0.5686
+  NB     30   44.54   58.55    3608    15533    520.1  0.5680
+  DE     30   59.14   37.67     834     8269    353.8  0.3891
+  IM     30   60.08   21.50     607     7645    273.9  0.2635
+  priorita' energia: QP > NB > DE > IM
+  priorita' tempo  : QP > NB > DE > IM
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                  5318.1     5152.1
+ripartizione               6290.1     4639.8   <- T_A=6290.1 T_B=0.0 c=4
+tutto FPGA                 6290.1     4639.8
+
+risparmio previsto: 9.9% vs CPU, 0.0% vs FPGA
+scheda 0: QP=15, NB=15, DE=15, IM=15
+scheda 1: QP=15, NB=15, DE=15, IM=15
+
+sequenza FPGA: QP(30) -> NB(30) -> DE(30) -> IM(30) -> QP(30) -> NB(30) -> DE(30) -> IM(30)
+sequenza CPU : (vuota)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  07:31:02
+<<< END    08:24:02
+
+==================================================================
+  FPGA0
+     QP    calcolo    677.5 s   transizione    5.8 s
+     NB    calcolo    668.0 s   transizione    7.6 s
+     DE    calcolo    882.1 s   transizione    5.2 s
+     IM    calcolo    899.7 s   transizione    5.7 s
+     tot   calcolo   3127.3 s   transizioni   24.3 s   (0.76% del makespan)
+  FPGA1
+     QP    calcolo    677.5 s   transizione    6.1 s
+     NB    calcolo    667.9 s   transizione    7.7 s
+     DE    calcolo    891.7 s   transizione    5.3 s
+     IM    calcolo    917.2 s   transizione    5.9 s
+     tot   calcolo   3154.2 s   transizioni   25.1 s   (0.79% del makespan)
+  CPU
+     tot   calcolo      0.0 s   transizioni    0.0 s   (0.00% del makespan)
+
+  MAKESPAN 3179.7 s   (previsto 6290.1 s, scarto -49.4%)
+
+  Finestra: 1795761062.725 -> 1795764242.400 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/val2_cresco8-fpga1_1126_1644/runs.tsv

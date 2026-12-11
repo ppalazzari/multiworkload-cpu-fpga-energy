@@ -1,0 +1,37 @@
+[CPU:NB] n_bodies=1036800  thread=48  unita'=4  EPS=1e-07
+[CPU:NB] unita': 4  tempo: 222.738 s  per unita': 55.6845 s  throughput: 17.979 GPair/s
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  NB      4   44.54   58.55    3608    15533    520.1  0.5680
+  priorita' energia: NB
+  priorita' tempo  : NB
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                   234.2      228.9
+ripartizione                234.2      228.9   <- T_A=0.0 T_B=234.2 c=0
+tutto FPGA                  183.6      145.1
+
+risparmio previsto: 0.0% vs CPU, -57.7% vs FPGA
+
+sequenza FPGA: (vuota)
+sequenza CPU : NB(4)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  20:00:14
+<<< END    20:04:53
+
+==================================================================
+  FPGA
+     tot   calcolo      0.0 s   transizioni    0.0 s   (0.00% del makespan)
+  CPU
+     NB    calcolo    222.7 s   transizione   55.7 s
+     tot   calcolo    222.7 s   transizioni   55.7 s   (20.01% del makespan)
+
+  MAKESPAN 278.5 s   (previsto 234.2 s, scarto +18.9%)
+
+  Finestra: 1795978814.750 -> 1795979093.202 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga2_1129_1248/runs.tsv

@@ -1,0 +1,60 @@
+Idle power (mean of V2): 634.0 W
+
+Worked example, N_w = 30, one card
+  rho order: NB, QP, DE, IM
+  budget W_C + a_QP + a_DE + a_IM - 2 t_cfg = 5011.6 + 6.8 - 11.4 = 5007.0 s; N-body weighs 3008.9 s, the remaining 1998.1 s take 19.9 units of QP
+  optimum (20,30,0,0): T 2252 s, E 2115.5 kJ; rounding down costs 1.8% more
+  reconfiguration: 2 x rho_QP t_cfg = 5.3 kJ (continuous optimum), 2 x P t_cfg = 7.2 kJ (integer optimum, 0.3%)
+  each workload alone, continuous optimum without fixed costs: QP 55%, NB 56%, DE 39%, IM 24%
+  each workload alone, integer optimum: QP 17 (57%), NB 17 (57%), DE 12 (40%), IM 7 (23%)  -> juxtaposed allocation (17,17,12,7)
+  juxtaposed: 2475.8 kJ predicted, +17.0% vs the optimum
+
+Integrality-gap bound: m * max_w(|Delta_w| + P max(t_F/m, t_C)) relative to the optimum
+  N_w = 30, m = 1: 49.4 kJ of 2115.5 kJ = 2.3%
+  N_w = 30, m = 2: 98.7 kJ of 1497.4 kJ = 6.6%
+  N_w = 10, m = 1: 49.4 kJ of 716.4 kJ = 6.9%
+
+Procedure variants (simple fill, prefixes, enumeration) against exhaustive search
+  P   634 N 30 m 1: simple (20, 30, 0, 0) +0.00% | prefixes (20, 30, 0, 0) +0.00% | enumeration (48 states) (20, 30, 0, 0) +0.00% | exhaustive (20, 30, 0, 0) 2115.5
+  P   634 N 30 m 2: simple (30, 30, 6, 0) +0.00% | prefixes (30, 30, 6, 0) +0.00% | enumeration (48 states) (30, 30, 6, 0) +0.00% | exhaustive (30, 30, 6, 0) 1497.4
+  P   634 N 10 m 1: simple (7, 10, 0, 0) +0.00% | prefixes (7, 10, 0, 0) +0.00% | enumeration (48 states) (7, 10, 0, 0) +0.00% | exhaustive (7, 10, 0, 0) 716.4
+  P   500 N 30 m 1: simple (20, 30, 0, 0) +0.00% | prefixes (20, 30, 0, 0) +0.00% | enumeration (48 states) (20, 30, 0, 0) +0.00% | exhaustive (20, 30, 0, 0) 1813.7
+  P   500 N 30 m 2: simple (30, 30, 6, 0) +0.00% | prefixes (30, 30, 6, 0) +0.00% | enumeration (48 states) (30, 30, 6, 0) +0.00% | exhaustive (30, 30, 6, 0) 1290.9
+  P   500 N 10 m 1: simple (7, 10, 0, 0) +0.00% | prefixes (7, 10, 0, 0) +0.00% | enumeration (48 states) (7, 10, 0, 0) +0.00% | exhaustive (7, 10, 0, 0) 612.7
+  P   400 N 30 m 1: simple (20, 30, 0, 0) +0.00% | prefixes (20, 30, 0, 0) +0.00% | enumeration (48 states) (20, 30, 0, 0) +0.00% | exhaustive (20, 30, 0, 0) 1588.5
+  P   400 N 30 m 2: simple (30, 30, 6, 0) +0.00% | prefixes (30, 30, 6, 0) +0.00% | enumeration (48 states) (30, 30, 6, 0) +0.00% | exhaustive (30, 30, 6, 0) 1136.8
+  P   400 N 10 m 1: simple (7, 10, 0, 0) +0.00% | prefixes (7, 10, 0, 0) +0.00% | enumeration (48 states) (7, 10, 0, 0) +0.00% | exhaustive (7, 10, 0, 0) 535.4
+  P   300 N 30 m 1: simple (20, 30, 0, 0) +0.00% | prefixes (20, 30, 0, 0) +0.00% | enumeration (48 states) (20, 30, 0, 0) +0.00% | exhaustive (20, 30, 0, 0) 1363.3
+  P   300 N 30 m 2: simple (30, 30, 6, 0) +0.00% | prefixes (30, 30, 6, 0) +0.00% | enumeration (48 states) (30, 30, 6, 0) +0.00% | exhaustive (30, 30, 6, 0) 982.8
+  P   300 N 10 m 1: simple (7, 10, 0, 0) +0.00% | prefixes (7, 10, 0, 0) +0.00% | enumeration (48 states) (7, 10, 0, 0) +0.00% | exhaustive (7, 10, 0, 0) 458.1
+  P   250 N 30 m 1: simple (30, 30, 0, 0) +0.00% | prefixes (30, 30, 0, 0) +0.00% | enumeration (48 states) (30, 30, 0, 0) +0.00% | exhaustive (30, 30, 0, 0) 1246.0
+  P   250 N 30 m 2: simple (30, 30, 30, 0) +0.00% | prefixes (30, 30, 30, 0) +0.00% | enumeration (48 states) (30, 30, 30, 0) +0.00% | exhaustive (30, 30, 30, 0) 884.7
+  P   250 N 10 m 1: simple (10, 10, 0, 0) +0.00% | prefixes (10, 10, 0, 0) +0.00% | enumeration (48 states) (10, 10, 0, 0) +0.00% | exhaustive (10, 10, 0, 0) 417.9
+  P   200 N 30 m 1: simple (30, 30, 0, 0) +0.00% | prefixes (30, 30, 0, 0) +0.00% | enumeration (48 states) (30, 30, 0, 0) +0.00% | exhaustive (30, 30, 0, 0) 1110.8
+  P   200 N 30 m 2: simple (30, 30, 30, 30) +0.00% | prefixes (30, 30, 30, 30) +0.00% | enumeration (48 states) (30, 30, 30, 30) +0.00% | exhaustive (30, 30, 30, 30) 760.1
+  P   200 N 10 m 1: simple (10, 10, 0, 0) +0.00% | prefixes (10, 10, 0, 0) +0.00% | enumeration (48 states) (10, 10, 0, 0) +0.00% | exhaustive (10, 10, 0, 0) 372.4
+  P   150 N 30 m 1: simple (30, 30, 0, 0) +0.00% | prefixes (30, 30, 0, 0) +0.00% | enumeration (48 states) (30, 30, 0, 0) +0.00% | exhaustive (30, 30, 0, 0) 975.6
+  P   150 N 30 m 2: simple (30, 30, 30, 30) +0.00% | prefixes (30, 30, 30, 30) +0.00% | enumeration (48 states) (30, 30, 30, 30) +0.00% | exhaustive (30, 30, 30, 30) 602.3
+  P   150 N 10 m 1: simple (10, 10, 0, 0) +0.00% | prefixes (10, 10, 0, 0) +0.00% | enumeration (48 states) (10, 10, 0, 0) +0.00% | exhaustive (10, 10, 0, 0) 327.0
+  P   100 N 30 m 1: simple (30, 30, 30, 30) +0.00% | prefixes (30, 30, 30, 30) +0.00% | enumeration (48 states) (30, 30, 30, 30) +0.00% | exhaustive (30, 30, 30, 30) 757.8
+  P   100 N 30 m 2: simple (30, 30, 30, 30) +0.00% | prefixes (30, 30, 30, 30) +0.00% | enumeration (48 states) (30, 30, 30, 30) +0.00% | exhaustive (30, 30, 30, 30) 444.5
+  P   100 N 10 m 1: simple (10, 10, 10, 10) +0.00% | prefixes (10, 10, 10, 10) +0.00% | enumeration (48 states) (10, 10, 10, 10) +0.00% | exhaustive (10, 10, 10, 10) 254.1
+
+Energy optimum versus makespan optimum (exhaustive search), N_w = 30
+  m 1 P   634: energy opt (20, 30, 0, 0) T   2252 E  2115.5 | makespan opt (20, 30, 0, 0) T   2252 E  2115.5 (+0.0%)
+  m 1 P   500: energy opt (20, 30, 0, 0) T   2252 E  1813.7 | makespan opt (20, 30, 0, 0) T   2252 E  1813.7 (+0.0%)
+  m 1 P   400: energy opt (20, 30, 0, 0) T   2252 E  1588.5 | makespan opt (20, 30, 0, 0) T   2252 E  1588.5 (+0.0%)
+  m 1 P   300: energy opt (20, 30, 0, 0) T   2252 E  1363.3 | makespan opt (20, 30, 0, 0) T   2252 E  1363.3 (+0.0%)
+  m 1 P   250: energy opt (30, 30, 0, 0) T   2704 E  1246.0 | makespan opt (20, 30, 0, 0) T   2252 E  1250.7 (+0.4%)
+  m 1 P   200: energy opt (30, 30, 0, 0) T   2704 E  1110.8 | makespan opt (20, 30, 0, 0) T   2252 E  1138.1 (+2.5%)
+  m 1 P   150: energy opt (30, 30, 0, 0) T   2704 E   975.6 | makespan opt (20, 30, 0, 0) T   2252 E  1025.5 (+5.1%)
+  m 1 P   100: energy opt (30, 30, 30, 30) T   6289 E   757.8 | makespan opt (20, 30, 0, 0) T   2252 E   912.9 (+20.5%)
+  m 2 P   634: energy opt (30, 30, 6, 0) T   1541 E  1497.4 | makespan opt (30, 30, 4, 0) T   1536 E  1510.6 (+0.9%)
+  m 2 P   500: energy opt (30, 30, 6, 0) T   1541 E  1290.9 | makespan opt (30, 30, 4, 0) T   1536 E  1304.8 (+1.1%)
+  m 2 P   400: energy opt (30, 30, 6, 0) T   1541 E  1136.8 | makespan opt (30, 30, 4, 0) T   1536 E  1151.3 (+1.3%)
+  m 2 P   300: energy opt (30, 30, 6, 0) T   1541 E   982.8 | makespan opt (30, 30, 4, 0) T   1536 E   997.7 (+1.5%)
+  m 2 P   250: energy opt (30, 30, 30, 0) T   2250 E   884.7 | makespan opt (30, 30, 4, 0) T   1536 E   920.9 (+4.1%)
+  m 2 P   200: energy opt (30, 30, 30, 30) T   3156 E   760.1 | makespan opt (30, 30, 4, 0) T   1536 E   844.2 (+11.1%)
+  m 2 P   150: energy opt (30, 30, 30, 30) T   3156 E   602.3 | makespan opt (30, 30, 4, 0) T   1536 E   767.4 (+27.4%)
+  m 2 P   100: energy opt (30, 30, 30, 30) T   3156 E   444.5 | makespan opt (30, 30, 4, 0) T   1536 E   690.6 (+55.4%)
+  corner thresholds Delta_w / t_F (one card): QP 260 W, NB 315 W, DE 139 W, IM 107 W

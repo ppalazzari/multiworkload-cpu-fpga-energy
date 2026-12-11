@@ -1,0 +1,7 @@
+# pcal 1128_1011  nodo cresco8-fpga1  strumento v2, runtime con polling: XRT di default, kds_interrupt=ert su 0000:33:00.1 e 0000:cc:00.1
+# governor performance (iniziale schedutil, ripristino con il profilo cresco8)
+# tuned 
+# xrt  Version : 2.19.194
+# kernel 5.14.0-427.13.1.el9_4.x86_64
+# avvio 2026-11-28 09:50:50
+# log potenza /tmp/pcal_power_1128_1011.log

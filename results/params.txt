@@ -1,0 +1,11 @@
+Idle power (C2): 625.4 W;  t_cfg interrupt 5.7 s, polling 7.7 s (polling, per bitstream: QP 6.5, NB 11.7, DE 5.4, IM 7.1)
+
+Table 5. Parameters measured in isolation
+w   t_F(s) t_C(s)  E_C(J)  E_F int  E_F poll  a_w(s) alpha(kJ) Delta(J) | Delta/(P tF) m=1 m=2 | delta m=1 m=2 | sigma m=1 m=2 | rho m=1 m=2
+QP   45.18  55.34   11993      242       456     0.7       0.1    11752 | 0.42 0.83 | 116.9 150.8 | 0.551 0.710 | 461.2 594.9
+NB   44.57  55.73   16995     2967      4335    55.5      16.5    14027 | 0.50 1.01 | 139.9 179.8 | 0.556 0.714 | 487.4 626.6
+DE   59.13  37.54    8799      557       975     3.8       0.5     8243 | 0.22 0.45 | 85.3 122.8 | 0.388 0.559 | 328.1 472.7
+IM   60.02  18.45    6959      529       830     2.3       0.5     6430 | 0.17 0.34 | 81.9 132.7 | 0.235 0.381 | 229.0 370.8
+
+Workloads ordered by E_C/E_F: QP 49.6, DE 15.8, IM 13.2, NB 5.7
+Corner thresholds Delta_w / t_F (one card): QP 260 W, NB 315 W, DE 139 W, IM 107 W

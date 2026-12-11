@@ -1,0 +1,7 @@
+# cal2 1126_1359  nodo cresco8-fpga2  strumento v2, runtime con interrupt: xrt.ini ert=false, kds_interrupt=cu su 0000:33:00.1 e 0000:cc:00.1
+# governor performance (iniziale schedutil, ripristino con il profilo cresco8)
+# tuned 
+# xrt  Version : 2.19.194
+# kernel 5.14.0-427.13.1.el9_4.x86_64
+# avvio 2026-11-23 16:00:33
+# log potenza /tmp/cal2_power_1126_1359.log

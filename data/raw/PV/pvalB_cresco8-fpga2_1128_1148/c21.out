@@ -1,0 +1,176 @@
+[FPGA:QP] Blocco       : 256 MB (16777216 parole da 128 bit)
+[FPGA:QP] Iterazioni   : 4655
+[FPGA:QP] Dati totali  : 1163.75 GB
+[FPGA:QP] INFO: Reading ~/workspace/QP_DYN/migr_quad_u55c/build/binary_container_1.xclbin
+[CPU:QP] worker: 8 istanze x 4 thread = 32 core
+[CPU:QP]   unita' per istanza: [250, 250, 250, 249, 249, 249, 249, 249]
+[CPU:QP]   core di partenza  : [0, 4, 8, 12, 24, 28, 32, 36]
+[CPU:QP]   thread principali : [16, 17, 18, 19, 40, 41, 42, 43]
+[CPU:QP]   esempio: taskset -c 16 ~/qp-dyn/cpu/build/qp_dyn_quad_omp ~/energy_comparisons/work/data/qpdyn 250
+[CPU:QP] [inst0] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst0] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst0] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst0] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst1] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst1] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst1] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst1] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst2] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst2] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst2] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst2] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst3] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst3] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst3] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst3] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst4] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst4] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst4] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst4] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst5] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst5] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst5] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst5] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst6] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst6] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst6] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst6] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] [inst7] Matrix source: qp_dyn_matrices.h (HLS hardcoded values)
+[CPU:QP] [inst7] size_in_bytes=268435456 sent_words=16777216 nb_rounds=1
+[CPU:QP] [inst7] Modulo reduction: Barrett (FPGA-equivalent)
+[CPU:QP] [inst7] Parallelismo: 4 thread, spinlock, affinità, granularità N=8 (184 parole/sync)
+[CPU:QP] tutte le istanze pronte
+[FPGA:QP] INFO: device[0] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:33:00.1
+[FPGA:QP] INFO: device[1] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:cc:00.1
+[FPGA:QP] INFO: QP_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:QP] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:QP] Device[0]: program successful!
+[FPGA:QP] DEVICE_USED index=0 bdf=0000:33:00.1
+[FPGA:QP] INFO: QP_CUS=1 unita' di calcolo
+[FPGA:QP] Dati generati in RAM (seme fisso)
+[CPU:QP] [inst1] unita': 250  tempo: 165.647 s  throughput: 0.377 GB/s
+[CPU:QP] [inst3] unita': 249  tempo: 164.562 s  throughput: 0.378 GB/s
+[CPU:QP] [inst5] unita': 249  tempo: 165.282 s  throughput: 0.377 GB/s
+[CPU:QP] [inst2] unita': 250  tempo: 164.923 s  throughput: 0.379 GB/s
+[CPU:QP] [inst4] unita': 249  tempo: 168.075 s  throughput: 0.370 GB/s
+[CPU:QP] [inst6] unita': 249  tempo: 164.441 s  throughput: 0.379 GB/s
+[CPU:QP] [inst0] unita': 250  tempo: 166.081 s  throughput: 0.376 GB/s
+[CPU:QP] [inst7] unita': 249  tempo: 165.122 s  throughput: 0.377 GB/s
+[CPU:QP] worker: chiusura delle 8 istanze in 0.11 s
+[CPU:QP] worker: 168.07 s per 1995 unita'
+[CPU:NB] n_bodies=1036800  thread=48  unita'=4  EPS=1e-07
+[FPGA:QP] CHECK fpga cu=0 iters=4655 words=16777216 H=281796a29a0b2772
+[FPGA:QP] 
+[FPGA:QP] --- risultati ---
+[FPGA:QP] H2C (fuori misura) : 25642 us;  BW = 9983.62 MB/s
+[FPGA:QP] C2H (fuori misura) : 21050 us;  BW = 12161.5 MB/s
+[FPGA:QP] Tempo di cifratura : 3.16212e+08 us (316.212 s)
+[FPGA:QP] Per iterazione     : 67929.6 us
+[FPGA:QP] Throughput         : 3768.61 MB/s
+[FPGA:QP] TEST FINISHED
+[FPGA:NB] n_bodies :1036800 T:6 threads: 1 dt: 0.001000
+[FPGA:NB] INFO: Reading ~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:NB] Loading: '~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:NB] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:NB] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:NB] Device[0]: program successful!
+[FPGA:NB] Simulated 1036800 particles
+[FPGA:NB] computing time: 267.169996
+[FPGA:DE] Found Platform
+[FPGA:DE] Platform Name: Xilinx
+[FPGA:DE] INFO: Reading ~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:DE] Loading: '~/workspace/Deflate_Vitis_2023_1/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:DE] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:DE] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:DE] Device[0]: program successful!
+[FPGA:DE] MAX_MEM_ALLOC_SIZE = 4 GB
+[FPGA:DE] GLOBAL_MEM_SIZE    = 0 GB
+[FPGA:DE] XRT build version: 2.19.194
+[FPGA:DE] Build hash: 7d8151e6ee73c6ec2e99501a58c9c2eca6cc68ce
+[FPGA:DE] Build date: 2025-05-18 11:45:44
+[FPGA:DE] Git branch: 2025.1
+[FPGA:DE] PID: 622525
+[FPGA:DE] UID: 28063
+[FPGA:DE] [Sat Nov 28 22:17:34 2026 GMT]
+[FPGA:DE] HOST: cresco8-fpga2.portici.enea.it
+[FPGA:DE] EXE: ~/energy_comparisons/work/hosts_dev/deflate_host_dev
+[FPGA:DE] [XRT] WARNING: unaligned host pointer '0x7ffdaf7f3b10' detected, this leads to extra memcpy
+[CPU:NB] unita': 4  tempo: 364.181 s  per unita': 91.0452 s  throughput: 10.996 GPair/s
+[CPU:IM] Matched files: 1
+[CPU:IM] Will process:  48
+[CPU:IM] OMP_THREADS:   48
+[CPU:IM] OPENCV_THREADS:1
+[CPU:IM] save_output:   0
+[CPU:IM] All images loaded in RAM
+[CPU:IM] Total processing time (no I/O): 153.27 s
+[CPU:IM] Total images processed (including repetitions): 21744
+[CPU:IM] Avg per processing: 0.00704886 s
+[FPGA:DE] Input File Size = 1191853424640 [B]
+[FPGA:DE] Output File Size = -1403251360 [B]
+[FPGA:DE] Deflating elapsed time : 601981379.000000 usec
+[FPGA:DE] Throughput = 1888.164717 [MB/sec]
+[FPGA:DE] 
+[FPGA:DE] Logger stopped
+[FPGA:DE] CONVERTER TEST PASSED
+[FPGA:IM] INFO: Reading ~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin
+[FPGA:IM] Loading: '~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin'
+[FPGA:IM] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:IM] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:IM] Device[0]: program successful!
+[FPGA:IM] Read Lamborghini_4096x4096_24bpp
+[FPGA:IM] computation ended. Writing output file
+[FPGA:IM] done
+[FPGA:IM] Processed 9321 (4096x4096) images 
+[FPGA:IM] Image Size = 16777216 pixels
+[FPGA:IM] Overall processing elapsed time : 184394706.000000 us
+[FPGA:IM] Write BW : 2426.360332 MB/sec
+[FPGA:IM] Nb clock cycles to process the images : 35956967670.000000
+[FPGA:IM] Nb pixels/cycle processed : 13.047299
+[FPGA:IM] Number of operations performed: 225086405252808.000000
+[FPGA:IM] Number of operations/cycle performed: 6259.882850
+[FPGA:IM] sustained speed : 1136.844191 GOp/s
+[FPGA:IM] PROCESSING IMAGE FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  QP     10   45.19   59.55     325    14072    536.1  0.5686
+  NB     10   44.54   58.55    3608    15533    520.1  0.5680
+  DE     10   59.14   37.67     834     8269    353.8  0.3891
+  IM     10   60.08   21.50     607     7645    273.9  0.2635
+  priorita' energia: QP > NB > DE > IM
+  priorita' tempo  : QP > NB > DE > IM
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                  1772.7     1717.4
+ripartizione               1376.8     1172.2   <- T_A=1376.8 T_B=563.3 c=4
+tutto FPGA                 2111.1     1556.8
+
+risparmio previsto: 31.7% vs CPU, 24.7% vs FPGA
+
+sequenza FPGA: QP(7) -> NB(6) -> DE(10) -> IM(3)
+sequenza CPU : QP(3) -> NB(4) -> IM(7)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  23:07:24
+<<< END    23:30:46
+
+==================================================================
+  FPGA
+     QP    calcolo    316.2 s   transizione    6.5 s
+     NB    calcolo    267.2 s   transizione   13.2 s
+     DE    calcolo    602.0 s   transizione    6.7 s
+     IM    calcolo    184.4 s   transizione    5.6 s
+     tot   calcolo   1369.8 s   transizioni   32.0 s   (2.28% del makespan)
+  CPU
+     QP    calcolo    168.1 s   transizione    0.3 s
+     NB    calcolo    364.2 s   transizione   82.9 s
+     IM    calcolo    153.3 s   transizione    1.3 s
+     tot   calcolo    685.5 s   transizioni   84.5 s   (6.02% del makespan)
+
+  MAKESPAN 1402.3 s   (previsto 1376.8 s, scarto +1.9%)
+
+  Finestra: 1795903644.536 -> 1795905046.833 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pvalB_cresco8-fpga2_1128_1148/runs.tsv

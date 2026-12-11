@@ -1,0 +1,54 @@
+[FPGA:NB] n_bodies :1036800 T:13 threads: 1 dt: 0.001000
+[FPGA:NB] INFO: Reading ~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin
+[FPGA:NB] Loading: '~/workspace/NBody_ver7_OutPeq15_InnerPeq8_U280/migr_u55c/build.hw/binary_container_1.xclbin'
+[FPGA:NB] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:NB] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[CPU:IM] Matched files: 1
+[CPU:IM] Will process:  48
+[CPU:IM] OMP_THREADS:   48
+[CPU:IM] OPENCV_THREADS:1
+[CPU:IM] save_output:   0
+[CPU:IM] All images loaded in RAM
+[FPGA:NB] Device[0]: program successful!
+[CPU:IM] Total processing time (no I/O): 340.084 s
+[CPU:IM] Total images processed (including repetitions): 37296
+[CPU:IM] Avg per processing: 0.0091185 s
+[FPGA:NB] Simulated 1036800 particles
+[FPGA:NB] computing time: 578.889661
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  NB     13   44.54   58.55    3608    15533    520.1  0.5680
+  IM     12   60.08   21.50     607     7645    273.9  0.2635
+  priorita' energia: NB > IM
+  priorita' tempo  : NB > IM
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                  1019.1     1019.3
+ripartizione                584.4      554.8   <- T_A=584.4 T_B=258.0 c=1
+tutto FPGA                 1310.8      987.5
+
+risparmio previsto: 45.6% vs CPU, 43.8% vs FPGA
+
+sequenza FPGA: NB(13)
+sequenza CPU : IM(12)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  17:19:00
+<<< END    17:28:51
+
+==================================================================
+  FPGA
+     NB    calcolo    578.9 s   transizione   12.2 s
+     tot   calcolo    578.9 s   transizioni   12.2 s   (2.06% del makespan)
+  CPU
+     IM    calcolo    340.1 s   transizione    1.3 s
+     tot   calcolo    340.1 s   transizioni    1.3 s   (0.23% del makespan)
+
+  MAKESPAN 591.2 s   (previsto 584.4 s, scarto +1.2%)
+
+  Finestra: 1795969140.148 -> 1795969731.332 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga1_1129_1248/runs.tsv

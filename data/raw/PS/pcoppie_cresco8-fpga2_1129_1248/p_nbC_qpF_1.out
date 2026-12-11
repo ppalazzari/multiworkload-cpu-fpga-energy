@@ -1,0 +1,60 @@
+[FPGA:QP] Blocco       : 256 MB (16777216 parole da 128 bit)
+[FPGA:QP] Iterazioni   : 7980
+[FPGA:QP] Dati totali  : 1995 GB
+[FPGA:QP] INFO: Reading ~/workspace/QP_DYN/migr_quad_u55c/build/binary_container_1.xclbin
+[FPGA:QP] INFO: device[0] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:33:00.1
+[FPGA:QP] INFO: device[1] xilinx_u55c_gen3x16_xdma_base_3  BDF 0000:cc:00.1
+[FPGA:QP] INFO: QP_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:QP] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:QP] Device[0]: program successful!
+[FPGA:QP] DEVICE_USED index=0 bdf=0000:33:00.1
+[FPGA:QP] INFO: QP_CUS=1 unita' di calcolo
+[FPGA:QP] Dati generati in RAM (seme fisso)
+[CPU:NB] n_bodies=1036800  thread=48  unita'=4  EPS=1e-07
+[CPU:NB] unita': 4  tempo: 322.736 s  per unita': 80.6839 s  throughput: 12.408 GPair/s
+[FPGA:QP] CHECK fpga cu=0 iters=7980 words=16777216 H=e5f5e6dbbfe16599
+[FPGA:QP] 
+[FPGA:QP] --- risultati ---
+[FPGA:QP] H2C (fuori misura) : 26052 us;  BW = 9826.5 MB/s
+[FPGA:QP] C2H (fuori misura) : 21208 us;  BW = 12070.9 MB/s
+[FPGA:QP] Tempo di cifratura : 5.42526e+08 us (542.526 s)
+[FPGA:QP] Per iterazione     : 67985.7 us
+[FPGA:QP] Throughput         : 3765.5 MB/s
+[FPGA:QP] TEST FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  QP     12   45.19   59.55     325    14072    536.1  0.5686
+  NB      4   44.54   58.55    3608    15533    520.1  0.5680
+  priorita' energia: QP > NB
+  priorita' tempo  : QP > NB
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                   948.8      906.5
+ripartizione                547.7      456.0   <- T_A=547.7 T_B=234.2 c=1
+tutto FPGA                  731.2      539.0
+
+risparmio previsto: 49.7% vs CPU, 15.4% vs FPGA
+
+sequenza FPGA: QP(12)
+sequenza CPU : NB(4)
+
+Attendo i sequencer (v2: nessun setup prima della barriera)...
+Quiete di 10 s...
+
+>>> START  14:14:43
+<<< END    14:23:52
+
+==================================================================
+  FPGA
+     QP    calcolo    542.5 s   transizione    6.5 s
+     tot   calcolo    542.5 s   transizioni    6.5 s   (1.17% del makespan)
+  CPU
+     NB    calcolo    322.7 s   transizione   59.1 s
+     tot   calcolo    322.7 s   transizioni   59.1 s   (10.76% del makespan)
+
+  MAKESPAN 549.2 s   (previsto 547.7 s, scarto +0.3%)
+
+  Finestra: 1795958083.627 -> 1795958632.869 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/pcoppie_cresco8-fpga2_1129_1248/runs.tsv

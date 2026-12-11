@@ -1,0 +1,53 @@
+[FPGA:IM] INFO: Reading ~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin
+[FPGA:IM] Loading: '~/workspace/DemoHipeac_Weq8Byte_singleKernel/ImgProc_plus_Deflate_system/Hardware/binary_container_1.xclbin'
+[FPGA:IM] INFO: FPGA_DEVICE=0 -> device[0], nessun ripiego
+[FPGA:IM] Trying to program device[0]: xilinx_u55c_gen3x16_xdma_base_3
+[FPGA:IM] Device[0]: program successful!
+[FPGA:IM] Read Lamborghini_4096x4096_24bpp
+[FPGA:IM] computation ended. Writing output file
+[FPGA:IM] done
+[FPGA:IM] Processed 9321 (4096x4096) images 
+[FPGA:IM] Image Size = 16777216 pixels
+[FPGA:IM] Overall processing elapsed time : 184034759.000000 us
+[FPGA:IM] Write BW : 2431.105963 MB/sec
+[FPGA:IM] Nb clock cycles to process the images : 35886778005.000000
+[FPGA:IM] Nb pixels/cycle processed : 13.072817
+[FPGA:IM] Number of operations performed: 225086405252808.000000
+[FPGA:IM] Number of operations/cycle performed: 6272.126331
+[FPGA:IM] sustained speed : 1139.067704 GOp/s
+[FPGA:IM] PROCESSING IMAGE FINISHED
+==================================================================
+  P_idle = 712.0 W    t_cfg = 5.4 s    E_cfg = 0.0 J
+  w       N     t_A     t_B     E_A      E_B      rho   sigma
+  IM      3   60.08   21.50     607     7645    273.9  0.2635
+  priorita' energia: IM
+  priorita' tempo  : IM
+==================================================================
+
+configurazione              T (s)     E (kJ)
+tutto CPU                    64.5       68.9
+ripartizione                185.6      134.0   <- T_A=185.6 T_B=0.0 c=1
+tutto FPGA                  185.6      134.0
+
+risparmio previsto: -94.6% vs CPU, 0.0% vs FPGA
+
+sequenza FPGA: IM(3)
+sequenza CPU : (vuota)
+
+Attendo il setup dei primi worker...
+Quiete di 10 s...
+
+>>> START  17:42:52
+<<< END    17:45:57
+
+==================================================================
+  FPGA
+     IM    calcolo    184.0 s
+     tot   calcolo    184.0 s   transizioni    0.0 s   (0.00% del makespan)
+  CPU
+     tot   calcolo      0.0 s   transizioni    0.0 s   (0.00% del makespan)
+
+  MAKESPAN 184.9 s   (previsto 185.6 s, scarto -0.4%)
+
+  Finestra: 1795452172.608 -> 1795452357.507 (epoch)
+  Marcatori in ~/energy_comparisons/work/raw/cu_cresco8-fpga1_1123_1710/runs.tsv
